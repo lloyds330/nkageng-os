@@ -9,7 +9,7 @@ Source code, tests and runbooks for AI-Native Nkageng. Same split as the LBA-FS 
 | The scheduler | The executable prompt text. The Airtable copy is for reading; if they differ, the scheduler is what runs. |
 
 ## Layout
-- `dispatcher/` dispatch logic and its tests (`python3 -m pytest dispatcher/test_dispatcher.py`).
+- `dispatcher/` dispatch logic and its tests (`cd dispatcher && python3 test_dispatcher.py`; it prints one PASS line per case, 25 in all).
 - `docs/` reference documents and runbooks.
 - `prompts/` copies of scheduled-task prompts, one file per agent, named as in the Agent Register (empty until populated; the Airtable Live Prompt field is the primary copy).
 
